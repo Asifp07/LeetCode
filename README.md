@@ -97,6 +97,7 @@ solving questions
 | [0013-roman-to-integer](https://github.com/Asifp07/LeetCode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Asifp07/LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Asifp07/LeetCode/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/Asifp07/LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Asifp07/LeetCode/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/Asifp07/LeetCode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Asifp07/LeetCode/tree/master/0268-missing-number) |
@@ -214,6 +215,7 @@ solving questions
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Asifp07/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Asifp07/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0069-sqrtx](https://github.com/Asifp07/LeetCode/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Asifp07/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Asifp07/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Asifp07/LeetCode/tree/master/0268-missing-number) |
@@ -346,4 +348,8 @@ solving questions
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Asifp07/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Asifp07/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
